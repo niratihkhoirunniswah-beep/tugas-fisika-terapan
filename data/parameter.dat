@@ -1,0 +1,10 @@
+# parameter        nilai_acuan   satuan      keterangan
+diameter_pipa      0.250         m           R = 0.125 m, saluran uji acuan (A = pi*R^2)
+koefisien_Cp       1.00          -           acuan ideal; rentang variasi 0.95 - 1.05
+dp_min             50            Pa          batas bawah beda tekanan diferensial Pitot statik
+dp_max             1000          Pa          batas atas beda tekanan diferensial Pitot statik
+rho_udara          1.204         kg/m^3      udara kering pada 20 deg C dan 1 atm
+rho_air            998           kg/m^3      air acuan modul pada 20 deg C
+mu_air             1.002e-3      Pa.s        viskositas dinamik air acuan pada 20 deg C
+alpha_laminar      0.5000        -           profil parabolik f(xi) = 1 - xi^2
+alpha_turbulen     0.816667      -           49/60, hukum pangkat f(xi) = (1 - xi)^(1/7)
