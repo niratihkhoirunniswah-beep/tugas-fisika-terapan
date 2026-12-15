@@ -1,0 +1,4 @@
+# kondisi          dp_Pa   catatan_kinerja_pengukuran
+aliran_rendah    50      Sensitif terhadap offset nol, derau, dan resolusi sensor.
+aliran_menengah  250     Rasio sinyal terhadap derau lebih baik; tetap perlu cek Ma.
+aliran_tinggi    1000    Kecepatan meningkat sqrt(20)x; periksa batas tak-mampat (Ma < 0,3).
